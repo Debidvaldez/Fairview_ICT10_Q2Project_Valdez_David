@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student GWA Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body {
+            font-family: "Trebuchet MS", sans-serif;
+            background-color: #f8d7da;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #8B0000;
+        }
+
+        .navbar .nav-link {
+            color: white !important;
+            font-weight: 500;
+        }
+
+        .navbar .nav-link.active {
+            color: #FFD700 !important;
+            font-weight: bold;
+        }
+
+        .navbar .nav-link:hover {
+            color: #FFD700 !important;
+        }
+
+        /* Main Container & Card */
+        .main-container {
+            max-width: 800px;
+            margin: 50px auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            color: #842029;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #bb2d3b;
+        }
+
+        .output-box {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #f8f9fa;
+            border-left: 5px solid #dc3545;
+            min-height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">O. B. Montessori Center</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link active" href="gwa.html">Grade Calculator</a>
+                    <a class="nav-link" href="clubs.html">Clubs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="card">
+            <h2>Student Grade Calculator</h2>
+
+            <label for="1stname">First Name:</label>
+            <input type="text" id="1stname">
+
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname">
+
+            <label for="science">Science:</label>
+            <input type="number" id="science">
+
+            <label for="math">Math:</label>
+            <input type="number" id="math">
+
+            <label for="english">English:</label>
+            <input type="number" id="english">
+
+            <label for="filipino">Filipino:</label>
+            <input type="number" id="filipino">
+
+            <label for="ict">ICT:</label>
+            <input type="number" id="ict">
+
+            <label for="pe">PE:</label>
+            <input type="number" id="pe">
+
+            <button py-click="gwa_calculation">Calculate GWA</button>
+
+            <div class="output-box">
+                <h5 id="student_info"></h5>
+                <div id="grade_summary"></div>
+                <h4 id="GWA"></h4>
+            </div>
+        </div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
